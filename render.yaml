@@ -2,7 +2,7 @@ services:
   - type: web
     name: gpt-researcher
     runtime: python
-    plan: starter
+    plan: free
     region: oregon
     # Render detects [tool.poetry] in pyproject.toml, activates a .venv during build, and boots the
     # app from it at runtime. Plain pip uses that activated .venv (pip == .venv/bin/pip), so deps land
